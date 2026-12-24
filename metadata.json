@@ -1,0 +1,6 @@
+{
+  "name": "Печать фото",
+  "description": "Простое и понятное приложение для быстрой печати фотографий на стандартном листе А4 по шагам 1-2-3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
